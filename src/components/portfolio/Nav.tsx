@@ -65,7 +65,7 @@ export function Nav() {
         <div className="col-start-2 flex shrink-0 items-center gap-3 lg:col-start-3">
           <span className="hidden items-center gap-2 rounded-full border border-border bg-secondary px-3 py-1.5 font-mono text-[10px] tracking-[0.1em] text-muted-foreground xl:inline-flex">
             <span className="size-1.5 rounded-full bg-term-green" aria-hidden="true" />
-            OPEN TO 2027 NEW GRAD ROLES
+            OPEN TO BACKEND + AI/ML ROLES
           </span>
           <a
             href={RESUME_URL}
