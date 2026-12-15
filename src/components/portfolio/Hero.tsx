@@ -11,7 +11,7 @@ const SCRIPT: { cmd: string; out: string[] }[] = [
     cmd: "focus --current",
     out: ["llm-serving", "distributed-systems", "backend-engineering", "developer-tooling"],
   },
-  { cmd: "status", out: ["OPEN_TO_2027_NEW_GRAD_ROLES"] },
+  { cmd: "status", out: ["OPEN_TO_BACKEND_AND_AI_ML_ROLES"] },
 ];
 
 export function Hero() {
@@ -35,7 +35,7 @@ export function Hero() {
       <div className="relative mx-auto w-full max-w-6xl px-5 pt-16 pb-14 md:px-8 md:pt-24">
         <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div className="min-w-0">
-            <p className="label-mono">Chicago, IL · B.S. Computer Science · UIC 2027</p>
+            <p className="label-mono">Chicago, IL · B.S. Computer Science · UIC</p>
             <h1 className="mt-4 max-w-xl text-4xl leading-[1.08] font-semibold tracking-tight text-balance md:text-5xl">
               Building the systems underneath the application layer.
             </h1>

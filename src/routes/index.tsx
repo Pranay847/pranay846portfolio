@@ -11,7 +11,7 @@ import { Section, Tag, TerminalWindow } from "@/components/portfolio/primitives"
 
 const TITLE = "Pranay Karakoti — Backend & AI Infrastructure Engineer";
 const DESC =
-  "Portfolio of Pranay Karakoti, CS student at UIC (2027) building LLM serving infrastructure, distributed systems, and developer tooling — with benchmarks.";
+  "Portfolio of Pranay Karakoti, CS student at UIC building LLM serving infrastructure, distributed systems, and developer tooling — with benchmarks.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -49,7 +49,7 @@ function Index() {
             <div className="space-y-5 text-[15px] leading-relaxed text-muted-foreground">
               <p className="text-foreground">
                 I&apos;m Pranay, a computer science student at the University of Illinois Chicago,
-                graduating May 2027 and based in Chicago.
+                based in Chicago.
               </p>
               <p>
                 Most of my work sits underneath the application layer: schedulers, allocators,
@@ -77,7 +77,6 @@ function Index() {
                 <K k="location" v="Chicago, IL" />
                 <K k="education" v="University of Illinois Chicago" />
                 <K k="degree" v="B.S. Computer Science" />
-                <K k="graduation" v="May 2027" />
                 {"\n"}
                 <span className="text-syntax-key">focus</span>
                 <span className="text-terminal-muted">:</span>
@@ -100,7 +99,10 @@ function Index() {
                 <span className="text-syntax-key">open_to</span>
                 <span className="text-terminal-muted">:</span>
                 <div className="text-syntax-num">
-                  <span className="text-terminal-muted">{"  - "}</span>2027 new grad roles
+                  <span className="text-terminal-muted">{"  - "}</span>backend engineering roles
+                </div>
+                <div className="text-syntax-num">
+                  <span className="text-terminal-muted">{"  - "}</span>AI/ML engineering roles
                 </div>
               </pre>
             </TerminalWindow>
@@ -186,8 +188,8 @@ function Index() {
                 Have a systems problem worth building?
               </h3>
               <p className="mt-4 max-w-md text-[15px] leading-relaxed text-muted-foreground">
-                Open to 2027 new grad roles in LLM serving infrastructure, distributed systems,
-                backend engineering, and developer tooling.
+                Looking for backend and AI/ML engineering roles: LLM serving infrastructure,
+                distributed systems, and developer tooling.
               </p>
 
               <div className="mt-7 flex flex-wrap gap-3">
@@ -245,7 +247,7 @@ function Index() {
         <div className="mx-auto grid w-full max-w-6xl gap-4 px-5 md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:px-8">
           <div className="min-w-0 space-y-1 font-mono text-[11px] tracking-[0.12em] text-muted-foreground uppercase">
             <p className="text-foreground">Pranay Karakoti / Chicago, IL</p>
-            <p>B.S. Computer Science / UIC / 2027</p>
+            <p>B.S. Computer Science / UIC</p>
             <p>Built with curiosity + too many benchmarks</p>
           </div>
           <div className="flex gap-4">
